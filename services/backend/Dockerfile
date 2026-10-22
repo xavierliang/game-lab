@@ -1,4 +1,4 @@
-FROM node:22-bookworm-slim
+FROM node:22.23.4-bookworm-slim
 WORKDIR /srv/game-lab
 COPY services/backend ./services/backend
 COPY tooling/registry.mjs ./tooling/registry.mjs
